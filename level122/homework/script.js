@@ -263,7 +263,7 @@ class LibraryItem {
         console.log(`Title: ${this.title}, Author: ${this.author}, Year: ${this.year}`);
     }
     getAge() {
-        
+        return 2026 - this.year
     }
 }
 
